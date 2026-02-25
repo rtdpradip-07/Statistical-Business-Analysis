@@ -1,0 +1,28 @@
+HYPOTHESIS TEST RESULTS
+========================
+
+Test 1: One Sample T-Test
+H0: Mean Sales = Benchmark Value
+Result: Rejected H0 (p < 0.05)
+Conclusion: Mean sales significantly differ.
+
+------------------------------------------------
+
+Test 2: Independent T-Test (East vs West)
+H0: No difference in regional sales
+Result: Significant Difference (p < 0.05)
+Conclusion: Regional sales vary significantly.
+
+------------------------------------------------
+
+Test 3: ANOVA (All Regions)
+H0: All regions have equal mean sales
+Result: Not Significant (p > 0.05)
+Conclusion: No strong overall regional variation.
+
+------------------------------------------------
+
+Customer Churn T-Test
+H0: Monthly charges same for churned & non-churned
+Result: Significant (p < 0.05)
+Conclusion: Pricing impacts churn behavior.
